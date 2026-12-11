@@ -3,9 +3,9 @@ function Footer() {
   return (
     <footer className="c-space mt-20 pt-8 pb-3 border-t border-black-300 flex justify-between items-center flex-wrap gap-5">
       <div className="text-white-500 flex gap-2">
-        <p>Terms & Conditions</p>
+        <a href="/terms" className="hover:text-white transition-colors">Terms &amp; Conditions</a>
         <p>|</p>
-        <p>Pivacy Policy</p>
+        <a href="/privacy" className="hover:text-white transition-colors">Privacy Policy</a>
       </div>
       <div className="flex gap-3" >
         <div className="social-icon" >
